@@ -1,0 +1,21 @@
+job_role,skills
+Data Scientist,Python SQL Machine_Learning Statistics Data_Visualization TensorFlow Pandas Numpy Scikit_Learn Jupyter
+Machine Learning Engineer,Python TensorFlow PyTorch Deep_Learning Machine_Learning Docker Kubernetes MLOps Scikit_Learn GPU
+Data Analyst,SQL Excel Python Power_BI Tableau Data_Visualization Statistics Reporting Business_Intelligence
+Backend Developer,Python Java APIs REST_APIs SQL Databases Node_JS Docker Git Microservices
+Frontend Developer,JavaScript HTML CSS React Vue Angular TypeScript UI_UX Figma Responsive_Design
+Full Stack Developer,JavaScript HTML CSS React Node_JS SQL Python Docker Git REST_APIs Databases
+DevOps Engineer,Docker Kubernetes CI_CD Linux AWS Git Ansible Terraform Monitoring Bash Automation
+Cloud Architect,AWS Azure GCP Cloud_Computing Architecture Networking Security Terraform Kubernetes Cost_Optimisation
+Cybersecurity Analyst,Network_Security Ethical_Hacking Linux Firewalls SIEM Penetration_Testing Cryptography Risk_Assessment
+AI Research Scientist,Python Research Machine_Learning Deep_Learning Mathematics Statistics Publications NLP Computer_Vision
+Database Administrator,SQL MySQL PostgreSQL MongoDB Oracle Database_Design Performance_Tuning Backup Recovery
+Mobile App Developer,Android iOS Swift Kotlin React_Native Flutter APIs Firebase Mobile_UI Testing
+Blockchain Developer,Solidity Ethereum Smart_Contracts Web3 Cryptography Distributed_Systems DeFi Security
+Systems Administrator,Linux Windows Networking Bash PowerShell Monitoring Virtualisation Active_Directory Security
+Business Intelligence Analyst,SQL Power_BI Tableau Excel Data_Modelling Reporting ETL Business_Intelligence DAX
+NLP Engineer,Python NLP NLTK SpaCy Transformers BERT Text_Processing Machine_Learning Deep_Learning
+Computer Vision Engineer,Python OpenCV Computer_Vision Deep_Learning PyTorch Image_Processing CNNs Object_Detection TensorFlow
+Site Reliability Engineer,Linux AWS Monitoring Kubernetes Docker Automation Incident_Response Performance_Engineering Bash
+Data Engineer,Python SQL ETL Spark Hadoop Kafka Data_Pipelines Airflow AWS Cloud_Computing Big_Data
+Embedded Systems Engineer,C C++ RTOS Microcontrollers Hardware_Programming Embedded_Linux IoT Sensors Assembly
